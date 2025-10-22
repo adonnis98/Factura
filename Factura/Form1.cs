@@ -9,7 +9,7 @@ namespace Factura
 
         private void btnGrabarCliente_Click(object sender, EventArgs e)
         {
-            if validarDatosCliente()) 
+            if (validarDatosCliente()) 
             {
                 MessageBox.Show($"Cliente {txtNombres.Text} grabado exitosamente.");
             }
@@ -23,7 +23,7 @@ namespace Factura
                 txtCedula.Focus();
                 return false;
             }
-            if (txtNombres.Text.Length == 0));
+            if (txtNombres.Text.Length == 0)
             {
                 MessageBox.Show("El nombre del cliente no puede estar vacío.");
                 txtNombres.Focus();
@@ -47,6 +47,7 @@ namespace Factura
                 txtMail.Focus();
                 return false;
             }
+            return true;
 
         }
     }
